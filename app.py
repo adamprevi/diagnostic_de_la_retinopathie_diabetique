@@ -18,8 +18,12 @@ st.set_page_config(
 )
 
 ROOT = Path(__file__).parent
-RESNET_PATH = Path(os.getenv("RESNET_MODEL_PATH", ROOT / "models" / "resnet50_dr.keras"))
-EFFICIENTNET_PATH = Path(os.getenv("EFFICIENTNET_MODEL_PATH", ROOT / "models" / "efficientnetb3_dr.keras"))
+RESNET_PATH = Path(os.getenv( "RESNET_MODEL_PATH", "/Users/ousseynoumor/Desktop/DIT/données_images/ANALYSE_DR_SORTIES/modeles/resnet50.keras"
+))
+
+EFFICIENTNET_PATH = Path(os.getenv("EFFICIENTNET_MODEL_PATH",  "/Users/ousseynoumor/Desktop/DIT/données_images/ANALYSE_DR_SORTIES/modeles/efficientnetb3.keras"
+))
+
 
 CLASS_NAMES = [
     "Grade 0 — Absence de rétinopathie détectée",
