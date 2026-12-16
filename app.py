@@ -152,7 +152,7 @@ with st.sidebar:
 st.markdown("""
 <div class="hero">
   <h1>DIT RETINA AI</h1>
-  <p>Plateforme expérimentale d'analyse et de classification de la rétinopathie diabétique</p>
+  <p>Plateforme expérimentale d'analyse et de classification de la rétinopathie diabétique developpée par Ousseynou DIOUF</p>
 </div>
 """, unsafe_allow_html=True)
 
